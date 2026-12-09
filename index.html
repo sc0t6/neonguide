@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGuide — Fortnite KBM &amp; Rocket League Controller Mechanics</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 16 16" style="width:12px;height:12px">
+            <rect x="2.5" y="2.5" width="11" height="11" rx="2" />
+            <line x1="6" y1="6" x2="10" y2="10" />
+          </svg>
+        </span>
+        NeonGuide
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link active" href="index.html">Overview</a>
+        <a class="nav-link" href="fortnite.html">Fortnite KBM</a>
+        <a class="nav-link" href="rocket-league.html">Rocket League</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="mode-switch" role="group" aria-label="Reading mode">
+          <button type="button" class="mode-btn active" data-mode="complex">
+            <span class="mode-dot" aria-hidden="true"></span>
+            Complex
+          </button>
+          <button type="button" class="mode-btn" data-mode="adhd">
+            <span class="mode-dot" aria-hidden="true"></span>
+            ADHD
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-scene">
+      <div class="hero-bg-wrap">
+        <img
+          class="hero-bg-img"
+          src="assets/hero-studio.jpg"
+          alt="Matte black mechanical keyboard and graphite controller resting on a dark desk mat"
+          width="1600"
+          height="900"
+          fetchpriority="high"
+        />
+        <div class="hero-bg-fade"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <h1>Bind-aware drills for Fortnite KBM and Rocket League</h1>
+          <p>
+            Set your keyboard or controller layout once. Every mechanic, visual schematic, stick direction, and routine adapts to your exact inputs.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-hero" href="fortnite.html">Open Fortnite KBM</a>
+            <a class="btn btn-hero" href="rocket-league.html">Open Rocket League</a>
+          </div>
+        </div>
+
+        <!-- Live interactive product preview rising from bottom of hero -->
+        <div class="preview-window" aria-label="Live skill card preview">
+          <div class="preview-topbar">
+            <div class="preview-dots">
+              <span class="preview-dot"></span>
+              <span class="preview-dot"></span>
+              <span class="preview-dot"></span>
+              <span style="margin-left:8px;">Live bind preview — toggle Complex / ADHD above</span>
+            </div>
+            <span class="preview-meta tabular">120 skills</span>
+          </div>
+
+          <div class="preview-grid" id="hero-preview-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-section">
+      <div class="container">
+        <div class="directory-grid">
+          <a class="guide-card" href="fortnite.html">
+            <div>
+              <div class="guide-label">
+                <span class="status-dot fn" aria-hidden="true"></span>
+                Keyboard and mouse
+              </div>
+              <h2>Fortnite KBM</h2>
+              <p>
+                Edit resets, protected highground retakes, shotgun pre-fires, 2x1 anti-pressure escapes, piece control, exploits, and endgame tarps mapped to your keys and mouse buttons.
+              </p>
+              <div class="guide-stats">
+                <div class="stat-cell">
+                  <span class="stat-val tabular">60</span>
+                  <span class="stat-lbl">Skills</span>
+                </div>
+                <div class="stat-cell">
+                  <span class="stat-val tabular">16</span>
+                  <span class="stat-lbl">KBM binds</span>
+                </div>
+                <div class="stat-cell">
+                  <span class="stat-val tabular">5</span>
+                  <span class="stat-lbl">Creative maps</span>
+                </div>
+              </div>
+            </div>
+            <div class="guide-footer">
+              <span>Open Fortnite KBM guide</span>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <line x1="3.5" y1="8" x2="12.5" y2="8" />
+                <polyline points="9 4.5 12.5 8 9 11.5" />
+              </svg>
+            </div>
+          </a>
+
+          <a class="guide-card" href="rocket-league.html">
+            <div>
+              <div class="guide-label">
+                <span class="status-dot rl" aria-hidden="true"></span>
+                PlayStation and Xbox controller
+              </div>
+              <h2>Rocket League</h2>
+              <p>
+                Fast aerials, half-flips, speedflips, directional air roll, flicks, wall setups, and flip resets with hardware button icons and L3 stick compass visuals.
+              </p>
+              <div class="guide-stats">
+                <div class="stat-cell">
+                  <span class="stat-val tabular">60</span>
+                  <span class="stat-lbl">Skills</span>
+                </div>
+                <div class="stat-cell">
+                  <span class="stat-val tabular">13</span>
+                  <span class="stat-lbl">Controller binds</span>
+                </div>
+                <div class="stat-cell">
+                  <span class="stat-val tabular">8</span>
+                  <span class="stat-lbl">Training packs</span>
+                </div>
+              </div>
+            </div>
+            <div class="guide-footer">
+              <span>Open Rocket League guide</span>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <line x1="3.5" y1="8" x2="12.5" y2="8" />
+                <polyline points="9 4.5 12.5 8 9 11.5" />
+              </svg>
+            </div>
+          </a>
+        </div>
+
+        <div class="spec-strip">
+          <div class="spec-item">
+            <h3>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <rect x="2" y="4" width="12" height="8" rx="1.5" />
+                <line x1="5" y1="8" x2="11" y2="8" />
+              </svg>
+              Hardware input chips
+            </h3>
+            <p>Mouse side buttons, scroll wheel, PlayStation and Xbox icons, and L3 directional stick arrows render directly inside every step.</p>
+          </div>
+          <div class="spec-item">
+            <h3>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <circle cx="8" cy="8" r="5.5" />
+                <polygon points="6.8 5.5 10.8 8 6.8 10.5 6.8 5.5" />
+              </svg>
+              Visual diagrams and video demos
+            </h3>
+            <p>Each skill includes a 3x3 edit grid, build path, or L3 stick compass plus a direct link to tutorial demonstrations.</p>
+          </div>
+          <div class="spec-item">
+            <h3>
+              <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                <line x1="2.5" y1="4.5" x2="13.5" y2="4.5" />
+                <circle cx="6" cy="4.5" r="1.5" fill="var(--surface-deep)" />
+                <line x1="2.5" y1="11.5" x2="13.5" y2="11.5" />
+                <circle cx="10.5" cy="11.5" r="1.5" fill="var(--surface-deep)" />
+              </svg>
+              Custom routines saved locally
+            </h3>
+            <p>Build 15 to 60 minute checklists paired with Raider's Mechanics Training V3, Custom Training Packs, and Freeplay drills.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>NeonGuide — Static mechanics handbook for GitHub Pages</span>
+      <span>Binds and routines stay in local browser storage</span>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/fortnite-data.js"></script>
+  <script src="js/rl-data.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const core = window.NeonCore;
+      const vis = window.NeonVisuals;
+      core.initModeSwitch();
+
+      const fnBinds = core.loadJSON('neonguide_fn_binds', null) || window.FN_DATA.presets.proOptimal.binds;
+      const rlPlat = localStorage.getItem('neonguide_rl_platform') === 'xbox' ? 'xbox' : 'ps';
+      const rlBinds = core.loadJSON('neonguide_rl_binds', null) || window.RL_DATA.presets[rlPlat].proStandard.binds;
+
+      const fnSample = window.FN_DATA.skills.find(s => s.id === 'scroll-reset-bait');
+      const rlSample = window.RL_DATA.skills.find(s => s.id === 'speedflip');
+
+      const fnDemo = vis.renderFortnite(fnSample, fnBinds);
+      const rlDemo = vis.renderRL(rlSample, rlBinds, rlPlat);
+
+      const grid = document.getElementById('hero-preview-grid');
+      grid.innerHTML = `
+        <div class="preview-pane theme-fn">
+          <div class="preview-pane-head">
+            <span class="preview-pane-title">${core.escapeHtml(fnSample.title)}</span>
+            <span class="preview-meta">Fortnite KBM</span>
+          </div>
+          <div class="skill-visual">
+            <div class="visual-head">
+              <span>Visual guide</span>
+              <span class="visual-caption">${core.escapeHtml(fnDemo.caption)}</span>
+            </div>
+            <div class="visual-stage">${fnDemo.svg}</div>
+          </div>
+          <div class="combo-strip">
+            ${fnSample.combo.map(s => `<span>${core.renderBinds(s, fnBinds)}</span>`).join('<span class="combo-arrow">-&gt;</span>')}
+          </div>
+          <div class="view-complex">
+            <p style="font-size:13px;color:var(--text-secondary)">${core.renderBinds(fnSample.complex.steps[1], fnBinds)}</p>
+          </div>
+          <div class="view-adhd">
+            <ul class="adhd-steps" style="margin-bottom:0">
+              <li><span class="adhd-num">1</span><span>${core.renderBinds(fnSample.adhd.steps[0], fnBinds)}</span></li>
+              <li><span class="adhd-num">2</span><span>${core.renderBinds(fnSample.adhd.steps[1], fnBinds)}</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="preview-pane theme-rl">
+          <div class="preview-pane-head">
+            <span class="preview-pane-title">${core.escapeHtml(rlSample.title)}</span>
+            <span class="preview-meta">Rocket League (${rlPlat === 'xbox' ? 'Xbox' : 'PS'})</span>
+          </div>
+          <div class="skill-visual">
+            <div class="visual-head">
+              <span>Stick &amp; pitch visual</span>
+              <span class="visual-caption">${core.escapeHtml(rlDemo.caption)}</span>
+            </div>
+            <div class="visual-stage">${rlDemo.svg}</div>
+          </div>
+          <div class="combo-strip">
+            ${rlSample.combo.map(s => `<span>${core.renderBinds(s, rlBinds, { mode: 'controller', platform: rlPlat })}</span>`).join('<span class="combo-arrow">-&gt;</span>')}
+          </div>
+          <div class="view-complex">
+            <p style="font-size:13px;color:var(--text-secondary)">${core.renderBinds(rlSample.complex.steps[2], rlBinds, { mode: 'controller', platform: rlPlat })}</p>
+          </div>
+          <div class="view-adhd">
+            <ul class="adhd-steps" style="margin-bottom:0">
+              <li><span class="adhd-num">1</span><span>${core.renderBinds(rlSample.adhd.steps[1], rlBinds, { mode: 'controller', platform: rlPlat })}</span></li>
+              <li><span class="adhd-num">2</span><span>${core.renderBinds(rlSample.adhd.steps[2], rlBinds, { mode: 'controller', platform: rlPlat })}</span></li>
+            </ul>
+          </div>
+        </div>
+      `;
+    });
+  </script>
+</body>
+</html>

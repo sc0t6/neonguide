@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rocket League Controller — NeonGuide</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="theme-rl">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 16 16" style="width:12px;height:12px">
+            <rect x="2.5" y="2.5" width="11" height="11" rx="2" />
+            <line x1="6" y1="6" x2="10" y2="10" />
+          </svg>
+        </span>
+        NeonGuide
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link" href="fortnite.html">Fortnite KBM</a>
+        <a class="nav-link active" href="rocket-league.html">Rocket League</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="mode-switch" role="group" aria-label="Reading mode">
+          <button type="button" class="mode-btn active" data-mode="complex">
+            <span class="mode-dot" aria-hidden="true"></span>
+            Complex
+          </button>
+          <button type="button" class="mode-btn" data-mode="adhd">
+            <span class="mode-dot" aria-hidden="true"></span>
+            ADHD
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <div class="page-title-group">
+        <div class="page-kicker">
+          <span class="status-dot rl" aria-hidden="true"></span>
+          PlayStation and Xbox controller
+        </div>
+        <h1>Rocket League skill book</h1>
+        <p>
+          Configure your 13 controller binds below. Every mechanic renders authentic PlayStation or Xbox button icons alongside L3 stick direction compasses and training pack codes.
+        </p>
+      </div>
+      <div class="page-metrics">
+        <div class="page-metric">
+          <strong class="tabular">60</strong>
+          <span>Skills</span>
+        </div>
+        <div class="page-metric">
+          <strong class="tabular">13</strong>
+          <span>Binds</span>
+        </div>
+        <div class="page-metric">
+          <strong class="tabular">8</strong>
+          <span>Packs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mandatory Controller Bind Panel -->
+    <section class="binds-panel" id="binds-panel">
+      <div class="binds-top">
+        <div>
+          <h2>Controller binds</h2>
+          <p>Select PlayStation or Xbox icons, then map your buttons or load a preset</p>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+          <div class="platform-switch" role="group" aria-label="Controller type">
+            <button type="button" class="platform-btn active" data-platform="ps">PlayStation</button>
+            <button type="button" class="platform-btn" data-platform="xbox">Xbox</button>
+          </div>
+          <span class="binds-status locked" id="binds-status">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Required to activate guide</span>
+          </span>
+        </div>
+      </div>
+
+      <div id="binds-form-wrap">
+        <div class="binds-grid" id="binds-grid"></div>
+        <div class="binds-actions">
+          <div class="binds-presets">
+            <button type="button" class="btn btn-sm" id="preset-pro-btn">Load Pro Standard</button>
+            <button type="button" class="btn btn-sm" id="preset-classic-btn">Load Classic Face-Boost</button>
+            <button type="button" class="btn btn-sm btn-ghost" id="clear-binds-btn">Clear</button>
+          </div>
+          <button type="button" class="btn btn-primary" id="save-binds-btn">Save controller binds</button>
+        </div>
+      </div>
+
+      <div id="binds-summary-wrap" class="hidden">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <span style="font-size:13px;color:var(--text-secondary);">Active controller icons mapped across all 60 mechanics</span>
+          <button type="button" class="btn btn-sm" id="edit-binds-btn">Edit controller binds</button>
+        </div>
+        <div class="binds-summary" id="binds-summary"></div>
+      </div>
+
+      <div class="stick-legend">
+        <span class="stick-legend-label">Directional stick legend (used in Complex &amp; ADHD steps)</span>
+        <div class="stick-legend-chips" id="stick-legend-chips"></div>
+      </div>
+    </section>
+
+    <!-- Gated Guide Content -->
+    <div class="gated-wrapper is-locked" id="gated-wrapper">
+      <div class="lock-banner">
+        <h3>
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+            <rect x="3.5" y="7.5" width="9" height="6" rx="1.5" />
+            <path d="M5.5 7.5V5.5a2.5 2.5 0 0 1 5 0v2" />
+          </svg>
+          Set your controller binds first
+        </h3>
+        <p>
+          Speedflips, half-flips, and directional air roll depend on your exact buttons. Map the required binds above or pick a preset to view all 60 mechanics.
+        </p>
+        <button type="button" class="btn btn-primary" id="jump-to-binds-btn">Configure binds</button>
+      </div>
+
+      <div class="gated-content">
+        <!-- Skill Book -->
+        <section class="section" id="skill-book">
+          <div class="section-header">
+            <div>
+              <h2>Skill book</h2>
+              <p>Each card shows an L3 stick compass, pitch schematic, controller icon sequence, and tutorial link</p>
+            </div>
+          </div>
+
+          <div class="skill-controls">
+            <div class="search-wrap">
+              <div class="search-box">
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <circle cx="7" cy="7" r="4.5" />
+                  <line x1="10.5" y1="10.5" x2="14" y2="14" />
+                </svg>
+                <input type="search" id="skill-search" class="skill-search" placeholder="Search skills" />
+              </div>
+              <select id="diff-filter" class="diff-select" aria-label="Filter by difficulty">
+                <option value="all">All levels</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+            <span class="skill-count tabular" id="skill-count">60 of 60 skills</span>
+          </div>
+          <div class="filter-bar" id="filter-bar"></div>
+          <div class="skills-grid" id="skills-grid"></div>
+        </section>
+
+        <!-- Training Routines & Packs -->
+        <section class="section" id="routines">
+          <div class="section-header">
+            <div>
+              <h2>Training routines and custom packs</h2>
+              <p>Follow a preset block or build a custom session with copy-ready training pack codes</p>
+            </div>
+          </div>
+
+          <div class="routine-layout">
+            <div class="panel-card">
+              <div class="routine-tabs" id="routine-tabs"></div>
+              <div id="routine-body"></div>
+            </div>
+
+            <div class="panel-card">
+              <h3>Custom training packs</h3>
+              <div class="maps-list" id="packs-list"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>NeonGuide — Rocket League controller</span>
+      <a href="fortnite.html">Switch to Fortnite KBM guide</a>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/rl-data.js"></script>
+  <script src="js/rl.js"></script>
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fortnite KBM — NeonGuide</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="theme-fn">
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 16 16" style="width:12px;height:12px">
+            <rect x="2.5" y="2.5" width="11" height="11" rx="2" />
+            <line x1="6" y1="6" x2="10" y2="10" />
+          </svg>
+        </span>
+        NeonGuide
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="index.html">Overview</a>
+        <a class="nav-link active" href="fortnite.html">Fortnite KBM</a>
+        <a class="nav-link" href="rocket-league.html">Rocket League</a>
+      </nav>
+
+      <div class="nav-controls">
+        <div class="mode-switch" role="group" aria-label="Reading mode">
+          <button type="button" class="mode-btn active" data-mode="complex">
+            <span class="mode-dot" aria-hidden="true"></span>
+            Complex
+          </button>
+          <button type="button" class="mode-btn" data-mode="adhd">
+            <span class="mode-dot" aria-hidden="true"></span>
+            ADHD
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <div class="page-title-group">
+        <div class="page-kicker">
+          <span class="status-dot fn" aria-hidden="true"></span>
+          Keyboard and mouse
+        </div>
+        <h1>Fortnite KBM skill book</h1>
+        <p>
+          Configure your 16 KBM binds below. Every edit grid, timing diagram, combo strip, and drill routine updates live to match your exact keys and mouse buttons.
+        </p>
+      </div>
+      <div class="page-metrics">
+        <div class="page-metric">
+          <strong class="tabular">60</strong>
+          <span>Skills</span>
+        </div>
+        <div class="page-metric">
+          <strong class="tabular">16</strong>
+          <span>Binds</span>
+        </div>
+        <div class="page-metric">
+          <strong class="tabular">5</strong>
+          <span>Maps</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mandatory KBM Keybind Panel -->
+    <section class="binds-panel" id="binds-panel">
+      <div class="binds-top">
+        <div>
+          <h2>KBM keybinds</h2>
+          <p>Click any slot and press a key, mouse side button (MB4/MB5), or scroll wheel</p>
+        </div>
+        <span class="binds-status locked" id="binds-status">
+          <span class="dot" aria-hidden="true"></span>
+          <span>Required to activate guide</span>
+        </span>
+      </div>
+
+      <div id="binds-form-wrap">
+        <div class="binds-grid" id="binds-grid"></div>
+        <div class="binds-actions">
+          <div class="binds-presets">
+            <button type="button" class="btn btn-sm" id="preset-pro-btn">Load Pro KBM</button>
+            <button type="button" class="btn btn-sm" id="preset-classic-btn">Load Classic Q/E/F</button>
+            <button type="button" class="btn btn-sm btn-ghost" id="clear-binds-btn">Clear</button>
+          </div>
+          <button type="button" class="btn btn-primary" id="save-binds-btn">Save keybinds</button>
+        </div>
+      </div>
+
+      <div id="binds-summary-wrap" class="hidden">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+          <span style="font-size:13px;color:var(--text-secondary);">Active KBM binds applied across all 60 skills</span>
+          <button type="button" class="btn btn-sm" id="edit-binds-btn">Edit keybinds</button>
+        </div>
+        <div class="binds-summary" id="binds-summary"></div>
+      </div>
+    </section>
+
+    <!-- Gated Guide Content -->
+    <div class="gated-wrapper is-locked" id="gated-wrapper">
+      <div class="lock-banner">
+        <h3>
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+            <rect x="3.5" y="7.5" width="9" height="6" rx="1.5" />
+            <path d="M5.5 7.5V5.5a2.5 2.5 0 0 1 5 0v2" />
+          </svg>
+          Set your KBM keybinds first
+        </h3>
+        <p>
+          Every Fortnite edit reset, retake, pre-fire, and routine is built around your real keybinds. Fill the required slots above or load a preset to begin.
+        </p>
+        <button type="button" class="btn btn-primary" id="jump-to-binds-btn">Configure binds</button>
+      </div>
+
+      <div class="gated-content">
+        <!-- Skill Book -->
+        <section class="section" id="skill-book">
+          <div class="section-header">
+            <div>
+              <h2>Skill book</h2>
+              <p>Filter by category or difficulty, switch Complex and ADHD modes in the header, and add skills to your custom routine</p>
+            </div>
+          </div>
+
+          <div class="skill-controls">
+            <div class="search-wrap">
+              <div class="search-box">
+                <svg class="icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <circle cx="7" cy="7" r="4.5" />
+                  <line x1="10.5" y1="10.5" x2="14" y2="14" />
+                </svg>
+                <input type="search" id="skill-search" class="skill-search" placeholder="Search skills" />
+              </div>
+              <select id="diff-filter" class="diff-select" aria-label="Filter by difficulty">
+                <option value="all">All levels</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+            <span class="skill-count tabular" id="skill-count">60 of 60 skills</span>
+          </div>
+          <div class="filter-bar" id="filter-bar"></div>
+          <div class="skills-grid" id="skills-grid"></div>
+        </section>
+
+        <!-- Training Routines & Maps -->
+        <section class="section" id="routines">
+          <div class="section-header">
+            <div>
+              <h2>Training routines and Creative maps</h2>
+              <p>Select a preset session or assemble your own custom routine with Raider's Mechanics Training V3 and companion maps</p>
+            </div>
+          </div>
+
+          <div class="routine-layout">
+            <div class="panel-card">
+              <div class="routine-tabs" id="routine-tabs"></div>
+              <div id="routine-body"></div>
+            </div>
+
+            <div class="panel-card">
+              <h3>Creative practice maps</h3>
+              <div class="maps-list" id="maps-list"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>NeonGuide — Fortnite KBM</span>
+      <a href="rocket-league.html">Switch to Rocket League controller guide</a>
+    </div>
+  </footer>
+
+  <script src="js/core.js"></script>
+  <script src="js/visuals.js"></script>
+  <script src="js/fortnite-data.js"></script>
+  <script src="js/fortnite.js"></script>
+</body>
+</html>
